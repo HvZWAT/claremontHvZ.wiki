@@ -1,6 +1,6 @@
 Welcome to the claremontHvZ wiki!
 
-##Mailer for HvZ mods
+## Mailer for HvZ mods
 Mailer is accessible in the navigation bar of the webpage. It is only accessible to moderators of HvZ. A Mailer form will popped up when the user click on the Mailer button in the navigation bar.
 
 ## Mailer form 
